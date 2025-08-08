@@ -1,0 +1,17 @@
+# Ignore image directories (training/reference images and uploads)
+images/
+uploads/
+
+# Ignore Python cache and logs
+__pycache__/
+*.py[cod]
+*.log
+
+# Ignore model outputs and intermediate files
+*.pkl
+
+
+# Ignore virtual environment folders 
+
+venv/
+
